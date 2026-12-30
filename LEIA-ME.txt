@@ -1,0 +1,14 @@
+PLANO DE TREINO — versão Android (PWA)
+
+Conteúdo:
+- index.html: aplicação
+- manifest.webmanifest: configuração de instalação
+- sw.js: cache offline
+
+Para instalar como aplicação no Android:
+1. Publique estes três ficheiros num alojamento HTTPS (por exemplo, um serviço de alojamento estático).
+2. Abra o endereço HTTPS no Chrome do Android.
+3. Toque no menu ⋮ e escolha "Instalar app" ou "Adicionar ao ecrã inicial".
+4. Confirme.
+
+Nota: o ZIP não se instala diretamente como widget Android. A instalação PWA cria um ícone/app no ecrã inicial. O progresso fica guardado localmente no navegador/dispositivo.
